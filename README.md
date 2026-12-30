@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hey there, stranger! ðŸ‘‹ I'm Manya Jain.
+# Hey there, stranger! 👋 I'm Manya Jain.
 
 ### Cybersecurity Graduate Trainee | Purple Teaming | Endpoint Security | Cryptography
 
-*Stay curious. Keep experimenting. Break things (responsibly).* ðŸš€
+*Stay curious. Keep experimenting. Break things (responsibly).* 🚀
 
 </div>
 
@@ -22,23 +22,23 @@ So, make yourself comfortable. Here's a little more about me!
 
 ---
 
-## ðŸ‘€ So, what am I interested in?
+## 👀 So, what am I interested in?
 
 Quite a few things, actually!
 
-- ðŸ›¡ï¸ **Purple Teaming:** Understanding how attacks and defences meet, and figuring out whether security controls actually do what they're supposed to.
-- ðŸ” **Cryptography:** Encryption algorithms have a special place in my heart. AES, RSA and the mathematics behind secure communication are things I can happily spend hours researching.
-- ðŸ–¥ï¸ **Endpoint Security:** Exploring EDR solutions, application control, security policies and endpoint protection.
-- ðŸ” **Vulnerability Assessment:** Finding weaknesses, understanding their impact and thinking about how to fix them.
-- ðŸ§ª **Security Research:** Experimenting, investigating and occasionally going down rabbit holes I didn't originally intend to explore.
+- 🛡️ **Purple Teaming:** Understanding how attacks and defences meet, and figuring out whether security controls actually do what they're supposed to.
+- 🔐 **Cryptography:** Encryption algorithms have a special place in my heart. AES, RSA and the mathematics behind secure communication are things I can happily spend hours researching.
+- 🖥️ **Endpoint Security:** Exploring EDR solutions, application control, security policies and endpoint protection.
+- 🔍 **Vulnerability Assessment:** Finding weaknesses, understanding their impact and thinking about how to fix them.
+- 🧪 **Security Research:** Experimenting, investigating and occasionally going down rabbit holes I didn't originally intend to explore.
 
-## ðŸ› ï¸ Things I've built (and a little bit of why)
+## 🛠️ Things I've built (and a little bit of why)
 
 I like building things that solve actual problems. Here are a few projects I've worked on.
 
-### ðŸ“Œ IncidentHub
+### 📌 IncidentHub
 
-**Python Â· SQLite Â· JavaScript Â· CSS**
+**Python · SQLite · JavaScript · CSS**
 
 Ever had an Excel sheet become so complicated that managing the data becomes a problem of its own?
 
@@ -55,11 +55,11 @@ It's a private, offline incident and alert tracker built for SOC analysts.
 
 Because incident tracking shouldn't feel like another incident.
 
-ðŸ”— **[Explore IncidentHub](https://github.com/manyajain12212367/IncidentHub)**
+🔗 **[Explore IncidentHub](https://github.com/manyajain12212367/IncidentHub)**
 
-### ðŸ” EnDecoder
+### 🔐 EnDecoder
 
-**AES Â· RSA Â· Cryptography**
+**AES · RSA · Cryptography**
 
 A full-stack cryptography project exploring multiple classical and modern encryption schemes.
 
@@ -67,11 +67,11 @@ I led the development of the AES and RSA encryption modules, working on their im
 
 And yes, cryptography is still one of those subjects I keep coming back to.
 
-ðŸ”— **[Explore EnDecoder](https://github.com/manyajain12212367/EnDecoder)**
+🔗 **[Explore EnDecoder](https://github.com/manyajain12212367/EnDecoder)**
 
-### ðŸ§¬ In-Memory Malware Analysis
+### 🧬 In-Memory Malware Analysis
 
-**Volatility 2 Â· Memory Forensics**
+**Volatility 2 · Memory Forensics**
 
 A hands-on project exploring memory artifacts and suspicious processes.
 
@@ -79,9 +79,9 @@ Worked with Volatility plugins for process analysis, investigated suspicious mod
 
 An older project, but definitely one that made me appreciate how much information a system's memory can reveal.
 
-### ðŸŒ OSINT Investigation
+### 🌐 OSINT Investigation
 
-**Google Dorks Â· Metadata Analysis Â· SOCMINT**
+**Google Dorks · Metadata Analysis · SOCMINT**
 
 Explored digital footprints using open-source intelligence techniques, metadata analysis and social media intelligence.
 
@@ -89,7 +89,7 @@ A project that taught me just how much information can be discovered from public
 
 ---
 
-## ðŸ’¼ What does my professional world look like?
+## 💼 What does my professional world look like?
 
 Currently, I'm working as a **Cybersecurity Graduate Trainee**, getting exposure to enterprise security technologies and real-world security implementations.
 
@@ -104,37 +104,37 @@ I'm still learning how all these technologies fit together, and honestly, that's
 
 ---
 
-## ðŸ† A little milestone!
+## 🏆 A little milestone!
 
 ### CompTIA Security+
 
-**Successfully cleared Â· December 2026**
+**Successfully cleared · December 2026**
 
 One of my biggest learning milestones so far!
 
 Preparing for Security+ helped me connect concepts across security architecture, threats, cryptography, risk management and security operations.
 
-Also, a little appreciation for all those Professor Messer videos and study sessions that helped me get here. ðŸ˜„
+Also, a little appreciation for all those Professor Messer videos and study sessions that helped me get here. 😄
 
 **Other learning experiences:**
 
-- CrowdStrike University â€“ Falcon learning.
-- Purple Academy â€“ Two courses completed.
-- CipherSchools â€“ Cybersecurity training.
+- CrowdStrike University – Falcon learning.
+- Purple Academy – Two courses completed.
+- CipherSchools – Cybersecurity training.
 
 ---
 
-## ðŸ§° My toolbox
+## 🧰 My toolbox
 
-**Languages:** Python Â· Java Â· SQL
+**Languages:** Python · Java · SQL
 
-**Security Technologies:** CrowdStrike Falcon Â· Trellix ePO Â· Solidcore Â· Nessus Â· Tenable Â· Wireshark Â· Volatility 2
+**Security Technologies:** CrowdStrike Falcon · Trellix ePO · Solidcore · Nessus · Tenable · Wireshark · Volatility 2
 
-**Areas I'm exploring:** Purple Teaming Â· Endpoint Security Â· EDR Â· Threat Detection Â· Cryptography Â· Vulnerability Assessment Â· OSINT
+**Areas I'm exploring:** Purple Teaming · Endpoint Security · EDR · Threat Detection · Cryptography · Vulnerability Assessment · OSINT
 
 ---
 
-## ðŸ¤” And finally, something beyond cybersecurity...
+## 🤔 And finally, something beyond cybersecurity...
 
 I don't really have a fixed routine when it comes to learning.
 
@@ -144,24 +144,25 @@ Sometimes I spend more time troubleshooting a problem than actually solving it.
 
 And sometimes, I build an entire application because I decide that an Excel sheet and I are no longer on speaking terms.
 
-I guess that's what being curious does to you. ðŸ˜‚
+I guess that's what being curious does to you. 😂
 
 ---
 
-## ðŸ¤ Well, that's enough about me. What about you?
+## 🤝 Well, that's enough about me. What about you?
 
 If you're someone who enjoys cybersecurity, experiments with new technologies, researches unusual things or simply likes building interesting projects, we might have something in common!
 
 I'm always open to connecting, learning from others and collaborating on interesting ideas.
 
-- ðŸ’¼ **[Let's connect on LinkedIn](https://www.linkedin.com/in/manya-jain-124184252)**
-- ðŸ’» **[Explore my GitHub repositories](https://github.com/manyajain12212367)**
-- ðŸ“§ **[Drop me an email](mailto:jainmanya1511@gmail.com)**
+- 💼 **[Let's connect on LinkedIn](https://www.linkedin.com/in/manya-jain-124184252)**
+- 💻 **[Explore my GitHub repositories](https://github.com/manyajain12212367)**
+- 📧 **[Drop me an email](mailto:jainmanya1511@gmail.com)**
 
 <div align="center">
 
-**Thanks for stopping by. And hey, don't be a stranger!** ðŸ‘‹
+**Thanks for stopping by. And hey, don't be a stranger!** 👋
 
-*Stay curious. Keep experimenting. Break things (responsibly).* ðŸš€
+*Stay curious. Keep experimenting. Break things (responsibly).* 🚀
 
 </div>
+
