@@ -119,7 +119,7 @@ Also, a little appreciation for all those Professor Messer videos and study sess
 **Other learning experiences:**
 
 - CrowdStrike University – Falcon learning.
-- Purple Academy – Two courses completed.
+- Purple Academy – Picus BAS tool learning
 - CipherSchools – Cybersecurity training.
 
 ---
@@ -128,7 +128,7 @@ Also, a little appreciation for all those Professor Messer videos and study sess
 
 **Languages:** Python · Java · SQL
 
-**Security Technologies:** CrowdStrike Falcon · Trellix ePO · Solidcore · Nessus · Tenable · Wireshark · Volatility 2
+**Security Technologies:** CrowdStrike Falcon · Trellix ePO Solidcore · Nessus Tenable · Wireshark · Volatility 2 
 
 **Areas I'm exploring:** Purple Teaming · Endpoint Security · EDR · Threat Detection · Cryptography · Vulnerability Assessment · OSINT
 
