@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey there, stranger! 👋 I'm Manya Jain.
+# Hey there, stranger! 👋 I'm Manya.
 
 ### Cybersecurity Graduate Trainee | Purple Teaming | Endpoint Security | Cryptography
 
